@@ -1,10 +1,10 @@
 {
   "meta": {
-    "event": "Qatar Grand Prix",
+    "event": "Abu Dhabi Grand Prix",
     "season": 2026,
     "phase": "qualifying",
-    "generated_at": "2026-11-29T21:17:09.754725+00:00",
-    "generated_label": "29 Nov 2026 · 21:17 UTC",
+    "generated_at": "2026-12-04T13:32:34.189683+00:00",
+    "generated_label": "04 Dec 2026 · 13:32 UTC",
     "dataset_kind": "public_snapshot",
     "source_status": "public_sources",
     "machine_learning_model": true,
@@ -12,17 +12,17 @@
     "disclaimer": "Probabilistic educational forecast. Not betting advice."
   },
   "circuit": {
-    "name": "Lusail International Circuit",
-    "country": "Qatar",
-    "latitude": 25.49,
-    "longitude": 51.4542,
-    "laps": 57,
-    "safety_car_prior": 0.28
+    "name": "Yas Marina Circuit",
+    "country": "United Arab Emirates",
+    "latitude": 24.4672,
+    "longitude": 54.6031,
+    "laps": 58,
+    "safety_car_prior": 0.32
   },
   "weather": {
-    "air_temperature": 22.6,
-    "wind_speed": 3.6,
-    "rain_probability": 0.0,
+    "air_temperature": 25.4,
+    "wind_speed": 20.8,
+    "rain_probability": 80.0,
     "current_rain": 0.0
   },
   "history": {
@@ -36,45 +36,45 @@
         "code": "RUS",
         "color": "#55ddd1",
         "values": [
-          67.5,
-          68.75,
-          67.625
+          52.5,
+          52.85,
+          53.65
         ]
       },
       {
         "code": "LEC",
         "color": "#ff6b57",
         "values": [
-          16.425,
-          15.15,
-          15.85
+          19.025,
+          18.45,
+          18.25
         ]
       },
       {
         "code": "ANT",
         "color": "#23d2c3",
         "values": [
-          8.55,
-          8.5,
-          8.725
+          12.025,
+          11.925,
+          11.475
         ]
       },
       {
         "code": "HAM",
         "color": "#ff4646",
         "values": [
-          3.4,
-          3.825,
-          3.475
+          6.7,
+          7.075,
+          6.8
         ]
       },
       {
         "code": "NOR",
         "color": "#ff9345",
         "values": [
-          2.05,
-          1.775,
-          1.925
+          4.4,
+          3.95,
+          3.85
         ]
       }
     ]
