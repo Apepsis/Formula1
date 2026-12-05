@@ -3,8 +3,8 @@ window.RACETWIN_DATA = {
     "event": "Abu Dhabi Grand Prix",
     "season": 2026,
     "phase": "qualifying",
-    "generated_at": "2026-12-05T01:47:15.802036+00:00",
-    "generated_label": "05 Dec 2026 · 01:47 UTC",
+    "generated_at": "2026-12-05T21:17:11.473402+00:00",
+    "generated_label": "05 Dec 2026 · 21:17 UTC",
     "dataset_kind": "public_snapshot",
     "source_status": "public_sources",
     "machine_learning_model": true,
@@ -20,8 +20,8 @@ window.RACETWIN_DATA = {
     "safety_car_prior": 0.32
   },
   "weather": {
-    "air_temperature": 23.3,
-    "wind_speed": 14.8,
+    "air_temperature": 20.0,
+    "wind_speed": 3.9,
     "rain_probability": 0.0,
     "current_rain": 0.0
   },
