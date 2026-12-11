@@ -3,10 +3,10 @@ window.RACETWIN_DATA = {
     "event": "Abu Dhabi Grand Prix",
     "season": 2026,
     "phase": "qualifying",
-    "generated_at": "2026-12-06T21:16:37.948101+00:00",
-    "generated_label": "06 Dec 2026 · 21:16 UTC",
-    "dataset_kind": "offline_demo",
-    "source_status": "offline_fallback: Unable to read https://api.open-meteo.com/v1/forecast: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=24.4672&longitude=54.6031&current=temperature_2m%2Cprecipitation%2Crain%2Cwind_speed_10m&hourly=precipitation_probability%2Ctemperature_2m&forecast_days=3&timezone=auto",
+    "generated_at": "2026-12-11T16:22:50.904749+00:00",
+    "generated_label": "11 Dec 2026 · 16:22 UTC",
+    "dataset_kind": "public_snapshot",
+    "source_status": "public_sources",
     "machine_learning_model": true,
     "simulation_default": 10000,
     "disclaimer": "Probabilistic educational forecast. Not betting advice."
@@ -20,9 +20,9 @@ window.RACETWIN_DATA = {
     "safety_car_prior": 0.32
   },
   "weather": {
-    "air_temperature": 20.0,
-    "wind_speed": 18.0,
-    "rain_probability": 22.0,
+    "air_temperature": 21.2,
+    "wind_speed": 16.7,
+    "rain_probability": 0.0,
     "current_rain": 0.0
   },
   "history": {
@@ -36,45 +36,45 @@ window.RACETWIN_DATA = {
         "code": "RUS",
         "color": "#55ddd1",
         "values": [
-          33.825,
-          32.75,
-          34.325
-        ]
-      },
-      {
-        "code": "HAM",
-        "color": "#ff4646",
-        "values": [
-          29.625,
-          29.925,
-          29.825
+          64.225,
+          65.95,
+          64.875
         ]
       },
       {
         "code": "LEC",
         "color": "#ff6b57",
         "values": [
-          25.475,
-          25.4,
-          25.05
+          17.825,
+          16.7,
+          17.1
         ]
       },
       {
         "code": "ANT",
         "color": "#23d2c3",
         "values": [
-          8.15,
-          8.5,
-          7.5
+          8.425,
+          8.275,
+          8.175
         ]
       },
       {
-        "code": "PIA",
-        "color": "#ffb153",
+        "code": "HAM",
+        "color": "#ff4646",
         "values": [
-          1.9,
+          5.4,
+          5.225,
+          5.3
+        ]
+      },
+      {
+        "code": "NOR",
+        "color": "#ff9345",
+        "values": [
           2.075,
-          2.2
+          1.8,
+          1.975
         ]
       }
     ]
@@ -92,17 +92,17 @@ window.RACETWIN_DATA = {
           "color": "#55ddd1",
           "wet_skill": 0.16,
           "grid": 1,
-          "strength": 0.92205,
-          "pace_delta": 0.198,
+          "strength": 0.88214,
+          "pace_delta": 0.08,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +1.00",
+              "form +0.67",
               "team +1.00",
               "grid P1",
-              "ML finish 3.1"
+              "ML finish 0.8"
             ]
           }
         },
@@ -113,14 +113,14 @@ window.RACETWIN_DATA = {
           "color": "#23d2c3",
           "wet_skill": 0.12,
           "grid": 2,
-          "strength": 0.77563,
-          "pace_delta": 0.183,
+          "strength": 0.66207,
+          "pace_delta": 0.198,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.96",
+              "form +1.00",
               "team +1.00",
               "grid P2",
               "ML finish 4.6"
@@ -134,17 +134,17 @@ window.RACETWIN_DATA = {
           "color": "#ff6b57",
           "wet_skill": 0.17,
           "grid": 3,
-          "strength": 0.90698,
-          "pace_delta": 0.151,
+          "strength": 0.73983,
+          "pace_delta": 0.037,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.92",
+              "form +0.59",
               "team +0.91",
               "grid P3",
-              "ML finish 2.9"
+              "ML finish 1.3"
             ]
           }
         },
@@ -155,17 +155,17 @@ window.RACETWIN_DATA = {
           "color": "#ff4646",
           "wet_skill": 0.22,
           "grid": 4,
-          "strength": 0.93818,
-          "pace_delta": 0.136,
+          "strength": 0.63571,
+          "pace_delta": 0.054,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.88",
+              "form +0.64",
               "team +0.91",
               "grid P4",
-              "ML finish 2.6"
+              "ML finish 2.3"
             ]
           }
         },
@@ -176,17 +176,17 @@ window.RACETWIN_DATA = {
           "color": "#ff9345",
           "wet_skill": 0.18,
           "grid": 5,
-          "strength": 0.60459,
-          "pace_delta": 0.112,
+          "strength": 0.55996,
+          "pace_delta": 0.044,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.83",
+              "form +0.64",
               "team +0.86",
               "grid P5",
-              "ML finish 6.7"
+              "ML finish 3.3"
             ]
           }
         },
@@ -197,17 +197,17 @@ window.RACETWIN_DATA = {
           "color": "#ffb153",
           "wet_skill": 0.1,
           "grid": 6,
-          "strength": 0.69713,
-          "pace_delta": 0.097,
+          "strength": 0.57077,
+          "pace_delta": -0.022,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.79",
+              "form +0.45",
               "team +0.86",
               "grid P6",
-              "ML finish 4.5"
+              "ML finish 2.2"
             ]
           }
         },
@@ -218,14 +218,14 @@ window.RACETWIN_DATA = {
           "color": "#4b77ff",
           "wet_skill": 0.25,
           "grid": 7,
-          "strength": 0.57544,
-          "pace_delta": 0.074,
+          "strength": 0.50428,
+          "pace_delta": 0.082,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.75",
+              "form +0.77",
               "team +0.82",
               "grid P7",
               "ML finish 6.5"
@@ -239,17 +239,17 @@ window.RACETWIN_DATA = {
           "color": "#6f8cff",
           "wet_skill": 0.08,
           "grid": 8,
-          "strength": 0.47009,
-          "pace_delta": 0.06,
+          "strength": 0.36002,
+          "pace_delta": -0.086,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.71",
+              "form +0.29",
               "team +0.82",
               "grid P8",
-              "ML finish 10.3"
+              "ML finish 5.3"
             ]
           }
         },
@@ -260,17 +260,17 @@ window.RACETWIN_DATA = {
           "color": "#7b8dff",
           "wet_skill": 0.09,
           "grid": 9,
-          "strength": 0.42479,
-          "pace_delta": 0.007,
+          "strength": 0.23534,
+          "pace_delta": -0.155,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.67",
+              "form +0.21",
               "team +0.63",
               "grid P9",
-              "ML finish 9.9"
+              "ML finish 9.2"
             ]
           }
         },
@@ -281,17 +281,17 @@ window.RACETWIN_DATA = {
           "color": "#95a2ff",
           "wet_skill": 0.05,
           "grid": 10,
-          "strength": 0.40588,
-          "pace_delta": -0.007,
+          "strength": 0.16998,
+          "pace_delta": -0.197,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.62",
+              "form +0.09",
               "team +0.63",
               "grid P10",
-              "ML finish 10.1"
+              "ML finish 12.6"
             ]
           }
         },
@@ -302,17 +302,17 @@ window.RACETWIN_DATA = {
           "color": "#3ec5ff",
           "wet_skill": 0.14,
           "grid": 11,
-          "strength": 0.43377,
-          "pace_delta": -0.026,
+          "strength": 0.18692,
+          "pace_delta": -0.188,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.58",
+              "form +0.12",
               "team +0.61",
               "grid P11",
-              "ML finish 7.9"
+              "ML finish 11.1"
             ]
           }
         },
@@ -323,17 +323,17 @@ window.RACETWIN_DATA = {
           "color": "#5ed2ff",
           "wet_skill": 0.08,
           "grid": 12,
-          "strength": 0.40381,
-          "pace_delta": -0.041,
+          "strength": 0.17165,
+          "pace_delta": -0.203,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.54",
+              "form +0.08",
               "team +0.61",
               "grid P12",
-              "ML finish 8.5"
+              "ML finish 11.2"
             ]
           }
         },
@@ -344,17 +344,17 @@ window.RACETWIN_DATA = {
           "color": "#c7cbd0",
           "wet_skill": 0.1,
           "grid": 13,
-          "strength": 0.32553,
-          "pace_delta": -0.071,
+          "strength": 0.11843,
+          "pace_delta": -0.241,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.50",
+              "form +0.02",
               "team +0.53",
               "grid P13",
-              "ML finish 11.2"
+              "ML finish 14.1"
             ]
           }
         },
@@ -365,17 +365,17 @@ window.RACETWIN_DATA = {
           "color": "#e2e5e8",
           "wet_skill": 0.07,
           "grid": 14,
-          "strength": 0.29335,
-          "pace_delta": -0.086,
+          "strength": 0.13184,
+          "pace_delta": -0.228,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.46",
+              "form +0.05",
               "team +0.53",
               "grid P14",
-              "ML finish 12.7"
+              "ML finish 14.2"
             ]
           }
         },
@@ -386,17 +386,17 @@ window.RACETWIN_DATA = {
           "color": "#b5e538",
           "wet_skill": 0.13,
           "grid": 15,
-          "strength": 0.27071,
-          "pace_delta": -0.11,
+          "strength": 0.11269,
+          "pace_delta": -0.246,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.42",
+              "form +0.03",
               "team +0.48",
               "grid P15",
-              "ML finish 12.5"
+              "ML finish 14.5"
             ]
           }
         },
@@ -407,17 +407,17 @@ window.RACETWIN_DATA = {
           "color": "#c9f253",
           "wet_skill": 0.06,
           "grid": 16,
-          "strength": 0.25005,
-          "pace_delta": -0.125,
+          "strength": 0.11349,
+          "pace_delta": -0.245,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.38",
+              "form +0.03",
               "team +0.48",
               "grid P16",
-              "ML finish 13.1"
+              "ML finish 14.5"
             ]
           }
         },
@@ -428,17 +428,17 @@ window.RACETWIN_DATA = {
           "color": "#4ca4ff",
           "wet_skill": 0.16,
           "grid": 17,
-          "strength": 0.24611,
-          "pace_delta": -0.134,
+          "strength": 0.11893,
+          "pace_delta": -0.242,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.33",
+              "form +0.02",
               "team +0.51",
               "grid P17",
-              "ML finish 12.6"
+              "ML finish 13.8"
             ]
           }
         },
@@ -449,17 +449,17 @@ window.RACETWIN_DATA = {
           "color": "#6db8ff",
           "wet_skill": 0.11,
           "grid": 18,
-          "strength": 0.2244,
-          "pace_delta": -0.148,
+          "strength": 0.11022,
+          "pace_delta": -0.247,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.29",
+              "form +0.01",
               "team +0.51",
               "grid P18",
-              "ML finish 13.3"
+              "ML finish 14.8"
             ]
           }
         },
@@ -470,17 +470,17 @@ window.RACETWIN_DATA = {
           "color": "#24b39b",
           "wet_skill": 0.23,
           "grid": 19,
-          "strength": 0.18888,
-          "pace_delta": -0.173,
+          "strength": 0.09751,
+          "pace_delta": -0.255,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.25",
+              "form +0.02",
               "team +0.46",
               "grid P19",
-              "ML finish 14.5"
+              "ML finish 16.1"
             ]
           }
         },
@@ -491,17 +491,17 @@ window.RACETWIN_DATA = {
           "color": "#46c9b4",
           "wet_skill": 0.09,
           "grid": 20,
-          "strength": 0.17065,
-          "pace_delta": -0.188,
+          "strength": 0.09108,
+          "pace_delta": -0.261,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.21",
+              "form +0.00",
               "team +0.46",
               "grid P20",
-              "ML finish 14.9"
+              "ML finish 16.4"
             ]
           }
         },
@@ -512,17 +512,17 @@ window.RACETWIN_DATA = {
           "color": "#9ba3ad",
           "wet_skill": 0.13,
           "grid": 21,
-          "strength": 0.14257,
-          "pace_delta": -0.214,
+          "strength": 0.08152,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.17",
+              "form +0.00",
               "team +0.40",
               "grid P21",
-              "ML finish 15.1"
+              "ML finish 15.7"
             ]
           }
         },
@@ -533,14 +533,14 @@ window.RACETWIN_DATA = {
           "color": "#b4bbc3",
           "wet_skill": 0.11,
           "grid": 22,
-          "strength": 0.1232,
-          "pace_delta": -0.229,
+          "strength": 0.08152,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.12",
+              "form +0.00",
               "team +0.40",
               "grid P22",
               "ML finish 15.7"
@@ -561,17 +561,17 @@ window.RACETWIN_DATA = {
           "color": "#55ddd1",
           "wet_skill": 0.16,
           "grid": 1,
-          "strength": 0.94705,
-          "pace_delta": 0.198,
+          "strength": 0.90714,
+          "pace_delta": 0.08,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +1.00",
+              "form +0.67",
               "team +1.00",
               "grid P1",
-              "ML finish 3.1"
+              "ML finish 0.8"
             ]
           }
         },
@@ -582,14 +582,14 @@ window.RACETWIN_DATA = {
           "color": "#23d2c3",
           "wet_skill": 0.12,
           "grid": 2,
-          "strength": 0.7998,
-          "pace_delta": 0.183,
+          "strength": 0.68624,
+          "pace_delta": 0.198,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.96",
+              "form +1.00",
               "team +1.00",
               "grid P2",
               "ML finish 4.6"
@@ -603,17 +603,17 @@ window.RACETWIN_DATA = {
           "color": "#ff6b57",
           "wet_skill": 0.17,
           "grid": 3,
-          "strength": 0.93031,
-          "pace_delta": 0.151,
+          "strength": 0.76316,
+          "pace_delta": 0.037,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.92",
+              "form +0.59",
               "team +0.91",
               "grid P3",
-              "ML finish 2.9"
+              "ML finish 1.3"
             ]
           }
         },
@@ -624,17 +624,17 @@ window.RACETWIN_DATA = {
           "color": "#ff4646",
           "wet_skill": 0.22,
           "grid": 4,
-          "strength": 0.96068,
-          "pace_delta": 0.136,
+          "strength": 0.65821,
+          "pace_delta": 0.054,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.88",
+              "form +0.64",
               "team +0.91",
               "grid P4",
-              "ML finish 2.6"
+              "ML finish 2.3"
             ]
           }
         },
@@ -645,17 +645,17 @@ window.RACETWIN_DATA = {
           "color": "#ff9345",
           "wet_skill": 0.18,
           "grid": 5,
-          "strength": 0.62626,
-          "pace_delta": 0.112,
+          "strength": 0.58163,
+          "pace_delta": 0.044,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.83",
+              "form +0.64",
               "team +0.86",
               "grid P5",
-              "ML finish 6.7"
+              "ML finish 3.3"
             ]
           }
         },
@@ -666,17 +666,17 @@ window.RACETWIN_DATA = {
           "color": "#ffb153",
           "wet_skill": 0.1,
           "grid": 6,
-          "strength": 0.71796,
-          "pace_delta": 0.097,
+          "strength": 0.5916,
+          "pace_delta": -0.022,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.79",
+              "form +0.45",
               "team +0.86",
               "grid P6",
-              "ML finish 4.5"
+              "ML finish 2.2"
             ]
           }
         },
@@ -687,14 +687,14 @@ window.RACETWIN_DATA = {
           "color": "#4b77ff",
           "wet_skill": 0.25,
           "grid": 7,
-          "strength": 0.59544,
-          "pace_delta": 0.074,
+          "strength": 0.52428,
+          "pace_delta": 0.082,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.75",
+              "form +0.77",
               "team +0.82",
               "grid P7",
               "ML finish 6.5"
@@ -708,17 +708,17 @@ window.RACETWIN_DATA = {
           "color": "#6f8cff",
           "wet_skill": 0.08,
           "grid": 8,
-          "strength": 0.48926,
-          "pace_delta": 0.06,
+          "strength": 0.37919,
+          "pace_delta": -0.086,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.71",
+              "form +0.29",
               "team +0.82",
               "grid P8",
-              "ML finish 10.3"
+              "ML finish 5.3"
             ]
           }
         },
@@ -729,17 +729,17 @@ window.RACETWIN_DATA = {
           "color": "#7b8dff",
           "wet_skill": 0.09,
           "grid": 9,
-          "strength": 0.44312,
-          "pace_delta": 0.007,
+          "strength": 0.25367,
+          "pace_delta": -0.155,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.67",
+              "form +0.21",
               "team +0.63",
               "grid P9",
-              "ML finish 9.9"
+              "ML finish 9.2"
             ]
           }
         },
@@ -750,17 +750,17 @@ window.RACETWIN_DATA = {
           "color": "#95a2ff",
           "wet_skill": 0.05,
           "grid": 10,
-          "strength": 0.42338,
-          "pace_delta": -0.007,
+          "strength": 0.18748,
+          "pace_delta": -0.197,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.62",
+              "form +0.09",
               "team +0.63",
               "grid P10",
-              "ML finish 10.1"
+              "ML finish 12.6"
             ]
           }
         },
@@ -771,17 +771,17 @@ window.RACETWIN_DATA = {
           "color": "#3ec5ff",
           "wet_skill": 0.14,
           "grid": 11,
-          "strength": 0.45044,
-          "pace_delta": -0.026,
+          "strength": 0.20359,
+          "pace_delta": -0.188,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.58",
+              "form +0.12",
               "team +0.61",
               "grid P11",
-              "ML finish 7.9"
+              "ML finish 11.1"
             ]
           }
         },
@@ -792,17 +792,17 @@ window.RACETWIN_DATA = {
           "color": "#5ed2ff",
           "wet_skill": 0.08,
           "grid": 12,
-          "strength": 0.41964,
-          "pace_delta": -0.041,
+          "strength": 0.18748,
+          "pace_delta": -0.203,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.54",
+              "form +0.08",
               "team +0.61",
               "grid P12",
-              "ML finish 8.5"
+              "ML finish 11.2"
             ]
           }
         },
@@ -813,17 +813,17 @@ window.RACETWIN_DATA = {
           "color": "#c7cbd0",
           "wet_skill": 0.1,
           "grid": 13,
-          "strength": 0.34053,
-          "pace_delta": -0.071,
+          "strength": 0.13343,
+          "pace_delta": -0.241,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.50",
+              "form +0.02",
               "team +0.53",
               "grid P13",
-              "ML finish 11.2"
+              "ML finish 14.1"
             ]
           }
         },
@@ -834,17 +834,17 @@ window.RACETWIN_DATA = {
           "color": "#e2e5e8",
           "wet_skill": 0.07,
           "grid": 14,
-          "strength": 0.30752,
-          "pace_delta": -0.086,
+          "strength": 0.14601,
+          "pace_delta": -0.228,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.46",
+              "form +0.05",
               "team +0.53",
               "grid P14",
-              "ML finish 12.7"
+              "ML finish 14.2"
             ]
           }
         },
@@ -855,17 +855,17 @@ window.RACETWIN_DATA = {
           "color": "#b5e538",
           "wet_skill": 0.13,
           "grid": 15,
-          "strength": 0.28404,
-          "pace_delta": -0.11,
+          "strength": 0.12602,
+          "pace_delta": -0.246,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.42",
+              "form +0.03",
               "team +0.48",
               "grid P15",
-              "ML finish 12.5"
+              "ML finish 14.5"
             ]
           }
         },
@@ -876,17 +876,17 @@ window.RACETWIN_DATA = {
           "color": "#c9f253",
           "wet_skill": 0.06,
           "grid": 16,
-          "strength": 0.26255,
-          "pace_delta": -0.125,
+          "strength": 0.12599,
+          "pace_delta": -0.245,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.38",
+              "form +0.03",
               "team +0.48",
               "grid P16",
-              "ML finish 13.1"
+              "ML finish 14.5"
             ]
           }
         },
@@ -897,17 +897,17 @@ window.RACETWIN_DATA = {
           "color": "#4ca4ff",
           "wet_skill": 0.16,
           "grid": 17,
-          "strength": 0.25778,
-          "pace_delta": -0.134,
+          "strength": 0.1306,
+          "pace_delta": -0.242,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.33",
+              "form +0.02",
               "team +0.51",
               "grid P17",
-              "ML finish 12.6"
+              "ML finish 13.8"
             ]
           }
         },
@@ -918,17 +918,17 @@ window.RACETWIN_DATA = {
           "color": "#6db8ff",
           "wet_skill": 0.11,
           "grid": 18,
-          "strength": 0.23523,
-          "pace_delta": -0.148,
+          "strength": 0.12105,
+          "pace_delta": -0.247,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.29",
+              "form +0.01",
               "team +0.51",
               "grid P18",
-              "ML finish 13.3"
+              "ML finish 14.8"
             ]
           }
         },
@@ -939,17 +939,17 @@ window.RACETWIN_DATA = {
           "color": "#24b39b",
           "wet_skill": 0.23,
           "grid": 19,
-          "strength": 0.19888,
-          "pace_delta": -0.173,
+          "strength": 0.10751,
+          "pace_delta": -0.255,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.25",
+              "form +0.02",
               "team +0.46",
               "grid P19",
-              "ML finish 14.5"
+              "ML finish 16.1"
             ]
           }
         },
@@ -960,17 +960,17 @@ window.RACETWIN_DATA = {
           "color": "#46c9b4",
           "wet_skill": 0.09,
           "grid": 20,
-          "strength": 0.17982,
-          "pace_delta": -0.188,
+          "strength": 0.10025,
+          "pace_delta": -0.261,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.21",
+              "form +0.00",
               "team +0.46",
               "grid P20",
-              "ML finish 14.9"
+              "ML finish 16.4"
             ]
           }
         },
@@ -981,17 +981,17 @@ window.RACETWIN_DATA = {
           "color": "#9ba3ad",
           "wet_skill": 0.13,
           "grid": 21,
-          "strength": 0.1509,
-          "pace_delta": -0.214,
+          "strength": 0.08985,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.17",
+              "form +0.00",
               "team +0.40",
               "grid P21",
-              "ML finish 15.1"
+              "ML finish 15.7"
             ]
           }
         },
@@ -1002,14 +1002,14 @@ window.RACETWIN_DATA = {
           "color": "#b4bbc3",
           "wet_skill": 0.11,
           "grid": 22,
-          "strength": 0.1307,
-          "pace_delta": -0.229,
+          "strength": 0.08902,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.12",
+              "form +0.00",
               "team +0.40",
               "grid P22",
               "ML finish 15.7"
@@ -1030,17 +1030,17 @@ window.RACETWIN_DATA = {
           "color": "#55ddd1",
           "wet_skill": 0.16,
           "grid": 1,
-          "strength": 0.96705,
-          "pace_delta": 0.198,
+          "strength": 0.92714,
+          "pace_delta": 0.08,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +1.00",
+              "form +0.67",
               "team +1.00",
               "grid P1",
-              "ML finish 3.1"
+              "ML finish 0.8"
             ]
           }
         },
@@ -1051,14 +1051,14 @@ window.RACETWIN_DATA = {
           "color": "#23d2c3",
           "wet_skill": 0.12,
           "grid": 2,
-          "strength": 0.81913,
-          "pace_delta": 0.183,
+          "strength": 0.70557,
+          "pace_delta": 0.198,
           "dnf_risk": 0.052,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.96",
+              "form +1.00",
               "team +1.00",
               "grid P2",
               "ML finish 4.6"
@@ -1072,17 +1072,17 @@ window.RACETWIN_DATA = {
           "color": "#ff6b57",
           "wet_skill": 0.17,
           "grid": 3,
-          "strength": 0.94898,
-          "pace_delta": 0.151,
+          "strength": 0.78183,
+          "pace_delta": 0.037,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.92",
+              "form +0.59",
               "team +0.91",
               "grid P3",
-              "ML finish 2.9"
+              "ML finish 1.3"
             ]
           }
         },
@@ -1093,17 +1093,17 @@ window.RACETWIN_DATA = {
           "color": "#ff4646",
           "wet_skill": 0.22,
           "grid": 4,
-          "strength": 0.97868,
-          "pace_delta": 0.136,
+          "strength": 0.67621,
+          "pace_delta": 0.054,
           "dnf_risk": 0.0605,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.88",
+              "form +0.64",
               "team +0.91",
               "grid P4",
-              "ML finish 2.6"
+              "ML finish 2.3"
             ]
           }
         },
@@ -1114,17 +1114,17 @@ window.RACETWIN_DATA = {
           "color": "#ff9345",
           "wet_skill": 0.18,
           "grid": 5,
-          "strength": 0.64359,
-          "pace_delta": 0.112,
+          "strength": 0.59896,
+          "pace_delta": 0.044,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.83",
+              "form +0.64",
               "team +0.86",
               "grid P5",
-              "ML finish 6.7"
+              "ML finish 3.3"
             ]
           }
         },
@@ -1135,17 +1135,17 @@ window.RACETWIN_DATA = {
           "color": "#ffb153",
           "wet_skill": 0.1,
           "grid": 6,
-          "strength": 0.73463,
-          "pace_delta": 0.097,
+          "strength": 0.60827,
+          "pace_delta": -0.022,
           "dnf_risk": 0.0653,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.79",
+              "form +0.45",
               "team +0.86",
               "grid P6",
-              "ML finish 4.5"
+              "ML finish 2.2"
             ]
           }
         },
@@ -1156,14 +1156,14 @@ window.RACETWIN_DATA = {
           "color": "#4b77ff",
           "wet_skill": 0.25,
           "grid": 7,
-          "strength": 0.61144,
-          "pace_delta": 0.074,
+          "strength": 0.54028,
+          "pace_delta": 0.082,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.75",
+              "form +0.77",
               "team +0.82",
               "grid P7",
               "ML finish 6.5"
@@ -1177,17 +1177,17 @@ window.RACETWIN_DATA = {
           "color": "#6f8cff",
           "wet_skill": 0.08,
           "grid": 8,
-          "strength": 0.50459,
-          "pace_delta": 0.06,
+          "strength": 0.39452,
+          "pace_delta": -0.086,
           "dnf_risk": 0.0691,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.71",
+              "form +0.29",
               "team +0.82",
               "grid P8",
-              "ML finish 10.3"
+              "ML finish 5.3"
             ]
           }
         },
@@ -1198,17 +1198,17 @@ window.RACETWIN_DATA = {
           "color": "#7b8dff",
           "wet_skill": 0.09,
           "grid": 9,
-          "strength": 0.45779,
-          "pace_delta": 0.007,
+          "strength": 0.26834,
+          "pace_delta": -0.155,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.67",
+              "form +0.21",
               "team +0.63",
               "grid P9",
-              "ML finish 9.9"
+              "ML finish 9.2"
             ]
           }
         },
@@ -1219,17 +1219,17 @@ window.RACETWIN_DATA = {
           "color": "#95a2ff",
           "wet_skill": 0.05,
           "grid": 10,
-          "strength": 0.43738,
-          "pace_delta": -0.007,
+          "strength": 0.20148,
+          "pace_delta": -0.197,
           "dnf_risk": 0.0872,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.62",
+              "form +0.09",
               "team +0.63",
               "grid P10",
-              "ML finish 10.1"
+              "ML finish 12.6"
             ]
           }
         },
@@ -1240,17 +1240,17 @@ window.RACETWIN_DATA = {
           "color": "#3ec5ff",
           "wet_skill": 0.14,
           "grid": 11,
-          "strength": 0.46377,
-          "pace_delta": -0.026,
+          "strength": 0.21692,
+          "pace_delta": -0.188,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.58",
+              "form +0.12",
               "team +0.61",
               "grid P11",
-              "ML finish 7.9"
+              "ML finish 11.1"
             ]
           }
         },
@@ -1261,17 +1261,17 @@ window.RACETWIN_DATA = {
           "color": "#5ed2ff",
           "wet_skill": 0.08,
           "grid": 12,
-          "strength": 0.43231,
-          "pace_delta": -0.041,
+          "strength": 0.20015,
+          "pace_delta": -0.203,
           "dnf_risk": 0.089,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.54",
+              "form +0.08",
               "team +0.61",
               "grid P12",
-              "ML finish 8.5"
+              "ML finish 11.2"
             ]
           }
         },
@@ -1282,17 +1282,17 @@ window.RACETWIN_DATA = {
           "color": "#c7cbd0",
           "wet_skill": 0.1,
           "grid": 13,
-          "strength": 0.35253,
-          "pace_delta": -0.071,
+          "strength": 0.14543,
+          "pace_delta": -0.241,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.50",
+              "form +0.02",
               "team +0.53",
               "grid P13",
-              "ML finish 11.2"
+              "ML finish 14.1"
             ]
           }
         },
@@ -1303,17 +1303,17 @@ window.RACETWIN_DATA = {
           "color": "#e2e5e8",
           "wet_skill": 0.07,
           "grid": 14,
-          "strength": 0.31885,
-          "pace_delta": -0.086,
+          "strength": 0.15734,
+          "pace_delta": -0.228,
           "dnf_risk": 0.0966,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.46",
+              "form +0.05",
               "team +0.53",
               "grid P14",
-              "ML finish 12.7"
+              "ML finish 14.2"
             ]
           }
         },
@@ -1324,17 +1324,17 @@ window.RACETWIN_DATA = {
           "color": "#b5e538",
           "wet_skill": 0.13,
           "grid": 15,
-          "strength": 0.29471,
-          "pace_delta": -0.11,
+          "strength": 0.13669,
+          "pace_delta": -0.246,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.42",
+              "form +0.03",
               "team +0.48",
               "grid P15",
-              "ML finish 12.5"
+              "ML finish 14.5"
             ]
           }
         },
@@ -1345,17 +1345,17 @@ window.RACETWIN_DATA = {
           "color": "#c9f253",
           "wet_skill": 0.06,
           "grid": 16,
-          "strength": 0.27255,
-          "pace_delta": -0.125,
+          "strength": 0.13599,
+          "pace_delta": -0.245,
           "dnf_risk": 0.1014,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.38",
+              "form +0.03",
               "team +0.48",
               "grid P16",
-              "ML finish 13.1"
+              "ML finish 14.5"
             ]
           }
         },
@@ -1366,17 +1366,17 @@ window.RACETWIN_DATA = {
           "color": "#4ca4ff",
           "wet_skill": 0.16,
           "grid": 17,
-          "strength": 0.26711,
-          "pace_delta": -0.134,
+          "strength": 0.13993,
+          "pace_delta": -0.242,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.33",
+              "form +0.02",
               "team +0.51",
               "grid P17",
-              "ML finish 12.6"
+              "ML finish 13.8"
             ]
           }
         },
@@ -1387,17 +1387,17 @@ window.RACETWIN_DATA = {
           "color": "#6db8ff",
           "wet_skill": 0.11,
           "grid": 18,
-          "strength": 0.2439,
-          "pace_delta": -0.148,
+          "strength": 0.12972,
+          "pace_delta": -0.247,
           "dnf_risk": 0.0985,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.29",
+              "form +0.01",
               "team +0.51",
               "grid P18",
-              "ML finish 13.3"
+              "ML finish 14.8"
             ]
           }
         },
@@ -1408,17 +1408,17 @@ window.RACETWIN_DATA = {
           "color": "#24b39b",
           "wet_skill": 0.23,
           "grid": 19,
-          "strength": 0.20688,
-          "pace_delta": -0.173,
+          "strength": 0.11551,
+          "pace_delta": -0.255,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.25",
+              "form +0.02",
               "team +0.46",
               "grid P19",
-              "ML finish 14.5"
+              "ML finish 16.1"
             ]
           }
         },
@@ -1429,17 +1429,17 @@ window.RACETWIN_DATA = {
           "color": "#46c9b4",
           "wet_skill": 0.09,
           "grid": 20,
-          "strength": 0.18715,
-          "pace_delta": -0.188,
+          "strength": 0.10758,
+          "pace_delta": -0.261,
           "dnf_risk": 0.1033,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.21",
+              "form +0.00",
               "team +0.46",
               "grid P20",
-              "ML finish 14.9"
+              "ML finish 16.4"
             ]
           }
         },
@@ -1450,17 +1450,17 @@ window.RACETWIN_DATA = {
           "color": "#9ba3ad",
           "wet_skill": 0.13,
           "grid": 21,
-          "strength": 0.15757,
-          "pace_delta": -0.214,
+          "strength": 0.09652,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.17",
+              "form +0.00",
               "team +0.40",
               "grid P21",
-              "ML finish 15.1"
+              "ML finish 15.7"
             ]
           }
         },
@@ -1471,14 +1471,14 @@ window.RACETWIN_DATA = {
           "color": "#b4bbc3",
           "wet_skill": 0.11,
           "grid": 22,
-          "strength": 0.1367,
-          "pace_delta": -0.229,
+          "strength": 0.09502,
+          "pace_delta": -0.273,
           "dnf_risk": 0.109,
           "explanation": {
             "title": "Current form anchors the prior",
             "copy": "The open-data snapshot combines season form, constructor strength and starting position.",
             "features": [
-              "form +0.12",
+              "form +0.00",
               "team +0.40",
               "grid P22",
               "ML finish 15.7"
