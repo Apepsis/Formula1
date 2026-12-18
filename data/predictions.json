@@ -3,8 +3,8 @@
     "event": "Abu Dhabi Grand Prix",
     "season": 2026,
     "phase": "qualifying",
-    "generated_at": "2026-12-14T04:23:07.192414+00:00",
-    "generated_label": "14 Dec 2026 · 04:23 UTC",
+    "generated_at": "2026-12-18T06:33:31.830448+00:00",
+    "generated_label": "18 Dec 2026 · 06:33 UTC",
     "dataset_kind": "public_snapshot",
     "source_status": "public_sources",
     "machine_learning_model": true,
@@ -20,9 +20,9 @@
     "safety_car_prior": 0.32
   },
   "weather": {
-    "air_temperature": 17.0,
-    "wind_speed": 8.6,
-    "rain_probability": 0.0,
+    "air_temperature": 25.1,
+    "wind_speed": 16.8,
+    "rain_probability": 2.0,
     "current_rain": 0.0
   },
   "history": {
@@ -36,36 +36,36 @@
         "code": "RUS",
         "color": "#55ddd1",
         "values": [
-          64.225,
-          65.95,
-          64.875
+          63.95,
+          65.4,
+          64.475
         ]
       },
       {
         "code": "LEC",
         "color": "#ff6b57",
         "values": [
-          17.825,
-          16.7,
-          17.1
+          17.95,
+          16.75,
+          17.125
         ]
       },
       {
         "code": "ANT",
         "color": "#23d2c3",
         "values": [
-          8.425,
-          8.275,
-          8.175
+          8.475,
+          8.55,
+          8.325
         ]
       },
       {
         "code": "HAM",
         "color": "#ff4646",
         "values": [
-          5.4,
-          5.225,
-          5.3
+          5.45,
+          5.275,
+          5.4
         ]
       },
       {
@@ -73,8 +73,8 @@
         "color": "#ff9345",
         "values": [
           2.075,
-          1.8,
-          1.975
+          1.825,
+          2.05
         ]
       }
     ]
