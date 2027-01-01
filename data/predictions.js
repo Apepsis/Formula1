@@ -3,8 +3,8 @@ window.RACETWIN_DATA = {
     "event": "Abu Dhabi Grand Prix",
     "season": 2026,
     "phase": "qualifying",
-    "generated_at": "2027-01-01T08:16:34.683057+00:00",
-    "generated_label": "01 Jan 2027 · 08:16 UTC",
+    "generated_at": "2027-01-01T20:51:47.450270+00:00",
+    "generated_label": "01 Jan 2027 · 20:51 UTC",
     "dataset_kind": "public_snapshot",
     "source_status": "public_sources",
     "machine_learning_model": true,
@@ -20,10 +20,10 @@ window.RACETWIN_DATA = {
     "safety_car_prior": 0.32
   },
   "weather": {
-    "air_temperature": 23.0,
-    "wind_speed": 18.2,
-    "rain_probability": 100.0,
-    "current_rain": 0.03
+    "air_temperature": 19.0,
+    "wind_speed": 17.7,
+    "rain_probability": 0.0,
+    "current_rain": 0.0
   },
   "history": {
     "phases": [
@@ -36,45 +36,45 @@ window.RACETWIN_DATA = {
         "code": "RUS",
         "color": "#55ddd1",
         "values": [
-          48.8,
-          49.25,
-          49.525
+          64.225,
+          65.95,
+          64.875
         ]
       },
       {
         "code": "LEC",
         "color": "#ff6b57",
         "values": [
-          19.875,
-          19.35,
-          19.3
+          17.825,
+          16.7,
+          17.1
         ]
       },
       {
         "code": "ANT",
         "color": "#23d2c3",
         "values": [
-          11.5,
-          11.375,
-          10.9
+          8.425,
+          8.275,
+          8.175
         ]
       },
       {
         "code": "HAM",
         "color": "#ff4646",
         "values": [
-          8.925,
-          9.4,
-          9.15
+          5.4,
+          5.225,
+          5.3
         ]
       },
       {
         "code": "NOR",
         "color": "#ff9345",
         "values": [
-          4.55,
-          4.25,
-          4.1
+          2.075,
+          1.8,
+          1.975
         ]
       }
     ]
